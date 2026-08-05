@@ -141,3 +141,14 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Obsidian plugin release artifacts and local state
+main.js
+*.map
+data.json
+
+# Editor and OS files
+.vscode
+*.iml
+.idea
+.DS_Store
